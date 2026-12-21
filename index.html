@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Golden Dates | Premium Natural Dates</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -43,42 +46,75 @@
 </section>
 
 <section class="products">
-    <h1>Premium dates for everyday snacking, gifting, and special moments.</h1>
-    <div class="all-products">
-        <img src="img/sukkaridates.png">
-        <div class="product-info">
-            <h4 class="product-title">Sukkari Dates</h4>
-            <p class="product-price">9,99 $
-                12,49 $ /1kg</p>
-            <a class="product-btn" href="#">Buy Now</a>
-        </div>
-    </div>
-     <div class="all-products">
-        <img src="img/sukkaridates.png">
-        <div class="product-info">
-            <h4 class="product-title">Sukkari Dates</h4>
-            <p class="product-price">9,99 $
-                12,49 $ /1kg</p>
-            <a class="product-btn" href="#">Buy Now</a>
-        </div>
-    </div>
-     <div class="all-products">
-        <img src="img/mejooldates.png">
-        <div class="product-info">
-            <h4 class="product-title">Mejool Dates</h4>
-            <p class="product-price">13,99 $
-                15,49 $ /1kg</p>
-            <a class="product-btn" href="#">Buy Now</a>
-        </div>
-    </div>
-     <div class="all-products">
-        <img src="img/mejooldates.png">
-        <div class="product-info">
-           <h4 class="product-title">Mejool Dates</h4>
-            <p class="product-price">13,99 $
-                15,49 $ /1kg</p>
-            <a class="product-btn" href="#">Buy Now</a>
-        </div>
+    <div class="product-slider">
+        <button class="slider-btn prev" aria-label="Previous products">&larr;</button>
+            <div class="products-header">
+                <h2>Our Dates</h2>
+                <p>Premium dates for everyday snacking, gifting, and special moments.</p>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="cardpics/majooldates.png" alt="Bowl of Mejool dates">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Mejool Dates</h3>
+                        <p class="product-price">$9.99</p>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="cardpics/ajwadates.png" alt="Bowl of Ajwa dates">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Ajwa Dates</h3>
+                        <p class="product-price">$9.99</p>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="cardpics/anbaradates.png" alt="Bowl of Anbara dates">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Anbara Dates</h3>
+                        <p class="product-price">$9.99</p>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="cardpics/mabroomdates.png" alt="Bowl of Mabroom dates">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Mabroom Dates</h3>
+                        <p class="product-price">$9.99</p>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="cardpics/degletnoordates.png" alt="Bowl of Deglet Noor dates">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Deglet Noor Dates</h3>
+                        <p class="product-price">$9.99</p>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="cardpics/safawidates.png" alt="Bowl of Safawi dates">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Safawi Dates</h3>
+                        <p class="product-price">$9.99</p>
+                    </div>
+                </article>
+            </div>
+        <button class="slider-btn next" aria-label="Next products">&rarr;</button>
     </div>
 </section>
 
@@ -102,6 +138,6 @@
         </div>
 
 </footer>
-
+    <script src="script.js"></script>
 </body>
 </html>
