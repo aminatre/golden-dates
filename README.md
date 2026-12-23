@@ -1,57 +1,70 @@
-# 🍯 Golden Dates
+# 🌴 Golden Dates
 
-A modern and elegant landing page for a fictional premium dates brand, designed and developed from scratch with **HTML5 and CSS3**.
+A landing page for **Golden Dates**, a fictional premium dates brand. I designed the page in Figma first and then built it from scratch with HTML, CSS and JavaScript.
 
-The project combines **web development, visual design, and user experience** to create a clean and premium digital presence for a fictional dates brand.
+🔗 **Live Demo:** [aminatre.github.io/golden-dates](https://aminatre.github.io/golden-dates/)
+🎨 **Figma Design:** [View in Figma](FIGMA-LINK-HERE)
 
-
-**🔗 Live Demo:** https://aminatre.github.io/golden-dates/
-
-**🎨 Figma:** [Design file](https://www.figma.com/design/4lKCmWfRKfREl4G1PCmQPW/Gloden-Dates?node-id=91-65&t=5K84jtNQ9u7gKbVP-1)
-
-<img width="1731" height="1378" alt="fullpage-preview" src="https://github.com/user-attachments/assets/e405f835-576d-43fc-a04c-38984789daf5" />
-
-> 🚧 **Status:** In progress – hero section and navigation are complete, further sections and the shop page are being built.
+**Status:** 🚧 In progress
 
 ## ✨ Features
 
-**Done**
-- Fixed navigation bar
-- Hero section with blurred glassmorphism effect
-- Custom typography and visual styling
-- Footer with navigation and branding
+### Done
+* Fixed navigation bar with logo and links
+* Hero section with background image, frosted-glass overlay and call-to-action button
+* Product section with a horizontal slider (arrow buttons and swipe/scroll)
+* Product cards with hover effect (image zoom, color change)
+* Footer with brand, links and copyright
 
-**In progress**
-- Shop page with product layout
-- Responsive layout for mobile
-- Additional landing page sections
+### In progress
+* Fully responsive layout for tablet and mobile
+* Scroll animations
+* About and contact sections
 
 ## 🎨 Design Process
-1. **Moodboard** – visual direction and brand mood
-2. **Style Guide** – colors, typography and spacing as reusable styles
-3. **Components** – buttons, cards and inputs with different states
-4. **Implementation** – translating the design section by section into HTML & CSS
+
+1. **Moodboard:** collected colors, textures and references for a warm, premium food brand
+2. **Style guide:** defined colors, typography and button styles in Figma
+3. **Components:** designed reusable UI components such as buttons and product cards
+4. **Development:** translated the design into HTML, CSS and JavaScript, section by section
+
+### Colors
+
+| Color | Hex | Usage |
+|---|---|---|
+| Golden Brown | `#AC7233` | Brand color, buttons, prices |
+| Dark Brown | `#7F5023` | Section headings |
+| Off-White | `#F4F4F7` | Navbar, product image background |
+| Charcoal | `#1E1E1E` | Text, footer |
+
+### Typography
+
+* **Outfit** for headings
+* **Inter** for body text
+
 ## 🛠️ Built With
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge\&logo=figma\&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-* Semantic HTML5
-* CSS3
-* Flexbox
-* Backdrop Filter
-* Figma
+* HTML5 (semantic structure, accessible image descriptions and button labels)
+* CSS3 (Flexbox, scroll snap, transitions, `clamp()` for fluid font sizes)
+* Vanilla JavaScript (slider navigation)
+* Google Fonts
+* GitHub Pages for deployment
 
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```text
 golden-dates/
 ├── index.html
-├── shop.html
 ├── style.css
-├── img/
-└── fonts/
+├── script.js
+├── img/        # Hero and product images
+├── cardpics/   # Product card images
+└── README.md
 ```
 
 ## 🚀 Getting Started
@@ -62,31 +75,21 @@ Clone the repository:
 git clone https://github.com/aminatre/golden-dates.git
 ```
 
-Navigate into the project folder:
-
-```bash
-cd golden-dates
-```
-
-Open `index.html` in your browser or run the project with a local development server such as **Live Server** in VS Code.
-
-No additional setup required.
+Open `index.html` in your browser. No installation or build step is needed.
 
 ## 💡 What I Learned
 
-Through this project, I practiced:
-
-* Structuring a multi-page website
-* Creating responsive and visually structured layouts
-* Working with Flexbox
-* Implementing glassmorphism and blur effects
-* Writing cleaner and more maintainable CSS
-* Improving semantic HTML structure
-* Translating a visual design into a functional website
+* Turning a Figma design into a working website
+* Building a horizontal product slider with CSS scroll snap and a few lines of JavaScript
+* Creating hover effects with CSS transitions and transforms
+* Choosing and combining fonts for a brand
+* Writing semantic and accessible HTML (one `h1` per page, `alt` texts, `aria-label`)
+* Working with Git: commits, pull, stash and resolving local vs. remote changes
 
 ## 🔮 Future Improvements
 
-* Add a responsive mobile navigation
-* Add subtle animations and hover interactions
-* Improve reusable component patterns
-* Expand the shop experience with interactive functionality
+* Complete the responsive layout for all sections
+* Add scroll animations
+* Add about and contact sections
+* Design a new logo
+* Optional autoplay for the product slider (with pause on hover)
