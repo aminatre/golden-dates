@@ -2,8 +2,9 @@
 
 A landing page for **Golden Dates**, a fictional premium dates brand. I designed the page in Figma first and then built it from scratch with HTML, CSS and JavaScript.
 
+![Golden Dates preview](img/preview.jpeg)
+
 🔗 **Live Demo:** [aminatre.github.io/golden-dates](https://aminatre.github.io/golden-dates/)
-🎨 **Figma Design:** [View in Figma](FIGMA-LINK-HERE)
 
 **Status:** 🚧 In progress
 
@@ -62,7 +63,7 @@ golden-dates/
 ├── index.html
 ├── style.css
 ├── script.js
-├── img/        # Hero and product images
+├── img/        # Hero image and preview screenshot
 ├── cardpics/   # Product card images
 └── README.md
 ```
@@ -91,5 +92,3 @@ Open `index.html` in your browser. No installation or build step is needed.
 * Complete the responsive layout for all sections
 * Add scroll animations
 * Add about and contact sections
-* Design a new logo
-* Optional autoplay for the product slider (with pause on hover)
